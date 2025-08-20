@@ -58,6 +58,7 @@
             this.btnCadastro.TabIndex = 4;
             this.btnCadastro.Text = "Cadastro";
             this.btnCadastro.UseVisualStyleBackColor = false;
+            this.btnCadastro.Click += new System.EventHandler(this.btnCadastro_Click);
             // 
             // lblMenu
             // 
